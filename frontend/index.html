@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExamAI - Hệ thống tạo đề thi thông minh</title>
+    <meta name="description" content="Hệ thống AI tạo câu hỏi trắc nghiệm tự động với quản lý ngân hàng câu hỏi, đề thi và AI hỗ trợ" />
+    <meta name="author" content="ExamAI" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:title" content="ExamAI - Hệ thống tạo đề thi thông minh" />
+    <meta property="og:description" content="Hệ thống AI tạo câu hỏi trắc nghiệm tự động với quản lý ngân hàng câu hỏi, đề thi và AI hỗ trợ" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/og-image.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@examai" />
+    <meta name="twitter:image" content="/og-image.png" />
+    
+    <!-- jQuery (required by MathQuill) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- MathQuill for math formula input -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mathquill@0.10.1/build/mathquill.css" />
+    <script src="https://cdn.jsdelivr.net/npm/mathquill@0.10.1/build/mathquill.min.js"></script>
+    
+    <!-- MathJax for math formula rendering -->
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        },
+        options: {
+          skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'],
+        },
+      };
+    </script>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
